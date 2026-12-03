@@ -27,6 +27,7 @@ Things I have made: companies, research, and things built for fun. Projects that
 
 ## My Research
 
+- [Fast Demucs](https://github.com/mrmartin/demucs), music source separation with Demucs about 10 times faster on an NVIDIA GPU, with the same output: batched CUDA graphs and fused Triton kernels ([write-up]({% post_url 2026-12-03-fast-demucs %}))
 - [Towers at Infinity]({{ "/towers-at-infinity.html" | relative_url }}), an interactive visualizer of the region between two fractal towers that converge but meet only at infinity ([write-up]({% post_url 2026-11-05-towers-at-infinity %}))
 - [PhD in Computer Vision with Active Learning](https://www.fit.vut.cz/study/phd-thesis/754/.en)
 - [My publications at Brno University of Technology](https://www.vut.cz/en/people/martin-kolar-149818/publikace#navigace-vizitka)
